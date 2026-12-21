@@ -16,6 +16,7 @@
 - [Initializing neural networks](#initializing-neural-networks)
 - [Embedding Projector](#embedding-projector)
 - [OpenAI Microscope](#openai-microscope)
+- [Inside an LLM](#inside-an-llm)
 
 ## Data
 
@@ -137,6 +138,14 @@ The OpenAI Microscope is a collection of visualizations of every significant lay
 - [Source: OAI](https://microscope.openai.com/)
 
 [<p align="center"><img src="https://github.com/Machine-Learning-Tokyo/DL_study_group/blob/master/images/openai_microscope.png" width="1000"></p>](https://microscope.openai.com/)
+
+## Inside an LLM
+
+Step through a real 27,744-parameter GPT in an interactive 3D scene, from one neuron to an attention head, a transformer block and the loop that writes text. Every number is computed live in the browser, and you can pick the prompt, zero out attention heads, and adjust temperature and top-k. Free, no account needed.
+
+- [Source: LearnMLByDoing](https://learnmlbydoing.dev/learn/transformers-llms/inside-an-llm)
+
+[<p align="center"><img src="images/inside_an_llm.png" width="1000"></p>](https://learnmlbydoing.dev/learn/transformers-llms/inside-an-llm)
 
 # Data
 
